@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PICT B.E. — Course Structure</title>
+
+  <!-- jQuery Mobile CSS (required) -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+
+  <style>
+    /* minimal, non-aesthetic layout only */
+    body{margin:0;font-family:system-ui,Arial,Helvetica,sans-serif}
+    .page-wrap{max-width:1200px;margin:0 auto;padding:8px}
+    .muted{color:#666;font-size:0.95rem;margin:0}
+    ul.subjects{padding-left:16px;margin:6px 0 0}
+    ul.subjects li{margin:8px 0}
+  </style>
+
+  <!-- jQuery (1.x for jQuery Mobile 1.4.5) and jQuery Mobile -->
+  <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+<body>
+
+  <div data-role="page" id="main" class="page-wrap">
+    <div data-role="header">
+      <h1>PICT — B.E. Course</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+      <p class="muted" style="text-align:center">Tap a year to expand and view subjects.</p>
+
+      <div data-role="collapsibleset" data-inset="true">
+        <div data-role="collapsible" data-collapsed="true">
+          <h3>FE (First Year)</h3>
+          <ul class="subjects">
+            <li><strong>Mathematics I</strong><br/><span class="muted">Calculus and linear algebra fundamentals.</span></li>
+            <li><strong>Physics</strong><br/><span class="muted">Mechanics, waves, optics basics.</span></li>
+            <li><strong>Engineering Graphics</strong><br/><span class="muted">Technical drawing skills.</span></li>
+          </ul>
+        </div>
+
+        <div data-role="collapsible" data-collapsed="true">
+          <h3>SE (Second Year)</h3>
+          <ul class="subjects">
+            <li><strong>Data Structures</strong><br/><span class="muted">Arrays, lists, trees, algorithms.</span></li>
+            <li><strong>Digital Systems</strong><br/><span class="muted">Logic design and basic microcontrollers.</span></li>
+            <li><strong>Database Systems</strong><br/><span class="muted">SQL and relational concepts.</span></li>
+          </ul>
+        </div>
+
+        <div data-role="collapsible" data-collapsed="true">
+          <h3>TE (Third Year)</h3>
+          <ul class="subjects">
+            <li><strong>Operating Systems</strong><br/><span class="muted">Processes, threads, memory management.</span></li>
+            <li><strong>Computer Networks</strong><br/><span class="muted">Layers, protocols, routing basics.</span></li>
+            <li><strong>Software Engineering</strong><br/><span class="muted">Lifecycle and design principles.</span></li>
+          </ul>
+        </div>
+
+        <div data-role="collapsible" data-collapsed="true">
+          <h3>BE (Final Year)</h3>
+          <ul class="subjects">
+            <li><strong>Machine Learning</strong><br/><span class="muted">Intro to supervised/unsupervised methods.</span></li>
+            <li><strong>Elective / Project</strong><br/><span class="muted">Major project and electives.</span></li>
+            <li><strong>Distributed Systems</strong><br/><span class="muted">Concurrency and large-scale design.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div data-role="footer">
+      <h4 style="font-size:0.8rem;margin:0;padding:8px;text-align:center">&copy; PICT</h4>
+    </div>
+  </div>
+
+</body>
+</html>
